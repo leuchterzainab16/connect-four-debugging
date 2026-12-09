@@ -6,3 +6,9 @@ Deno.test("dummy", () => {
   const winner = board.winner(Player.PlayerX, 1, 1);
   assertEquals(winner, Player.Nobody);
 });
+
+Deno.test("dummy", () => {
+  const board = new Board();
+  const winner = board.winner(Player.PlayerX, 1, 1);
+  assertEquals(winner, Player.Nobody);
+});
